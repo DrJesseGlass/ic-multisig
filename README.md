@@ -172,11 +172,11 @@ already has a single sha2 keeps it through `cargo update -p ic-multisig`.
 
 ## Reporting
 
-A bug: https://github.com/DrJesseGlass/ic-multisig/issues/new/choose.
+A bug: https://github.com/attested-labs/ic-multisig/issues/new/choose.
 
 A security problem: privately, never in a public issue, at
-https://github.com/DrJesseGlass/ic-multisig/security/advisories/new.
-[SECURITY.md](https://github.com/DrJesseGlass/ic-multisig/blob/main/SECURITY.md)
+https://github.com/attested-labs/ic-multisig/security/advisories/new.
+[SECURITY.md](https://github.com/attested-labs/ic-multisig/blob/main/SECURITY.md)
 says what is in scope.
 
 ## Conventions

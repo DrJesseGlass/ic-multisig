@@ -7,7 +7,7 @@ assignees: ''
 ---
 
 <!-- If this is a security problem, stop: report it privately at
-     https://github.com/DrJesseGlass/ic-multisig/security/advisories/new
+     https://github.com/attested-labs/ic-multisig/security/advisories/new
      A tally that counts what it should not, or a signature that verifies
      when it should not, is a security problem. -->
 
